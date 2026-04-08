@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family:'Courier New', Courier, monospace;
+}
+.parent1{
+    width: 450px;
+    height: 150px;
+    background-color:mediumvioletred;
+    border: 2px solid blue;
+    margin: 20px auto;
+    padding: 2px;
+    display:flex;
+    align-items:start;
+    justify-content: space-between;
+    gap: 10px;
+    box-shadow: inset 0 0 100px gray;
+}
+.parent1 .circle{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    border: 2px solid black;
+    border-radius: 50%;
+    margin: 20px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: 550px;
+    color: white;
+}
+.parent2{
+    width: 450px;
+    height: 150px;
+    background-color:red;
+    border: 2px solid black;
+    margin: 20px auto;
+    padding: 2px;
+    display:flex;
+    align-items:start;
+    justify-content: space-evenly;
+    gap: 10px;
+    box-shadow: inset 0 0 100px gray;
+}
+.parent2 .circle{
+    width: 100px;
+    height: 100px;
+    background-color:yellow;
+    border: 2px solid black;
+    border-radius: 50%;
+    margin: 20px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: 550px;
+    color:black;
+}
+.parent3{
+    width: 450px;
+    height: 150px;
+    background-color:green;
+    border: 2px solid black;
+    margin: 20px auto;
+    padding: 2px;
+    display:flex;
+    align-items:start;
+    justify-content: space-around;
+    gap: 10px;
+    box-shadow: inset 0 0 100px gray;
+}
+.parent3 .circle{
+    width: 100px;
+    height: 100px;
+    background-color:red;
+    border: 2px solid black;
+    border-radius: 50%;
+    margin: 20px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: 550px;
+    color:black;
+}
